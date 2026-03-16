@@ -1,0 +1,186 @@
+body{
+
+margin:0;
+font-family: 'Segoe UI';
+background:#f5f7fb;
+
+}
+
+/* HEADER */
+
+header{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:white;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+
+}
+
+nav a{
+
+margin:0 15px;
+text-decoration:none;
+color:#333;
+font-weight:600;
+
+}
+
+nav a:hover{
+
+color:#6a5cff;
+
+}
+
+
+/* HERO */
+
+.hero{
+
+height:80vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+
+background:linear-gradient(120deg,#6a5cff,#00c9ff);
+
+color:white;
+
+}
+
+.hero h2{
+
+font-size:48px;
+
+}
+
+.cta{
+
+background:white;
+color:#6a5cff;
+padding:12px 30px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+.cta:hover{
+
+background:#eee;
+
+}
+
+
+/* FEATURES */
+
+.features{
+
+padding:60px 10%;
+text-align:center;
+
+}
+
+.cards{
+
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+
+}
+
+.card{
+
+background:white;
+padding:30px;
+border-radius:15px;
+width:260px;
+
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+
+transition:0.3s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+.card i{
+
+font-size:35px;
+color:#6a5cff;
+
+}
+
+
+/* ABOUT */
+
+.about{
+
+padding:80px 20%;
+text-align:center;
+font-size:18px;
+
+}
+
+
+/* CONTACT */
+
+.contact{
+
+text-align:center;
+padding:60px;
+
+}
+
+.social a{
+
+font-size:26px;
+margin:10px;
+padding:15px;
+
+border-radius:50%;
+color:white;
+background:#6a5cff;
+
+display:inline-block;
+
+transition:0.3s;
+
+}
+
+.social a:hover{
+
+background:#00c9ff;
+transform:scale(1.2);
+
+}
+
+.map iframe{
+
+width:80%;
+height:300px;
+margin-top:30px;
+border:0;
+border-radius:10px;
+
+}
+
+
+/* FOOTER */
+
+footer{
+
+text-align:center;
+padding:20px;
+background:#222;
+color:white;
+
+}
